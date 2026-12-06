@@ -22,7 +22,7 @@ jobs:
           fetch-depth: 1
           ref: ${{ github.event.pull_request.head.sha }}
       - name: Run Gosec Security Scanner
-        uses: securego/gosec@14c713478ed40c9bdfa56d35d9c2142b91608106 # master
+        uses: securego/gosec@f9d10b5c8edb2590a10683c8d1e72520491621aa # master
         with:
           args: -exclude-generated ./...
         env:
