@@ -96,7 +96,7 @@ spec:
             type: string
         steps:
           - name: check-if-test-relevant
-            image: quay.io/konflux-ci/release-service-utils@sha256:14cc7c9550cf0cecf0ba675e6ac827994f183391b94cba5a1c9a63dce5ef4f67
+            image: quay.io/konflux-ci/release-service-utils@sha256:0cd3f371c1bc38c86519e4332466ab67d51ead6c645d970cd90bdf0339e99812
             env:
               - name: SNAPSHOT
                 value: $(params.SNAPSHOT)
@@ -144,7 +144,7 @@ spec:
             description: Short unique identifier shared by IBM provision and deprovision.
         steps:
           - name: generate
-            image: quay.io/konflux-ci/release-service-utils@sha256:14cc7c9550cf0cecf0ba675e6ac827994f183391b94cba5a1c9a63dce5ef4f67
+            image: quay.io/konflux-ci/release-service-utils@sha256:0cd3f371c1bc38c86519e4332466ab67d51ead6c645d970cd90bdf0339e99812
             script: |
               #!/usr/bin/env bash
               set -euo pipefail
